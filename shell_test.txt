@@ -1,0 +1,2 @@
+Shell execution test file.
+Created by Cursor agent on 2026-03-05.
